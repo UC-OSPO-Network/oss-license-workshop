@@ -91,19 +91,27 @@ Dependencies are not only code. Data can have a license too, and the license sho
 
 ## Challenge: list Valentina's dependencies
 
-<!-- TODO (group): supply four or five real packages with their real licenses, including one weak copyleft and one strong copyleft package. -->
+<!-- Draft for the group. Licenses checked on PyPI and in each source repository on 2026-12-08. Licenses can change between versions. -->
 
 Valentina's project uses the packages in the table below. For each package, say which category its license belongs to: permissive, weak copyleft, or strong copyleft.
 
 | Package | License |
 |---|---|
-| TODO | TODO |
+| [NumPy](https://pypi.org/project/numpy/) | BSD 3-Clause (some bundled code has other permissive terms) |
+| [pandas](https://pypi.org/project/pandas/) | BSD 3-Clause |
+| [Requests](https://pypi.org/project/requests/) | Apache 2.0 |
+| [Paramiko](https://pypi.org/project/paramiko/) | LGPL 2.1 |
+| [mysqlclient](https://pypi.org/project/mysqlclient/) | GPL 2.0 or later |
 
 Table: Valentina's packages and their licenses
 
 ::::::::::::::::::::::::::::::: solution
 
-<!-- TODO (group): answer key for the table above. -->
+<!-- Draft answer key. An expert should confirm. -->
+
+- Permissive: NumPy, pandas, and Requests. Requests uses Apache 2.0, which also grants patent rights, so UC rates some ways of distributing it as moderate risk.
+- Weak copyleft: Paramiko.
+- Strong copyleft: mysqlclient. This is the package to look at first if Valentina wants to keep part of her project closed.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
