@@ -63,7 +63,7 @@ When you use someone else's code, their license applies to what you do with it. 
 
 <!-- Draft for the expert to check. Assumes the dependency is combined with your code into one program that you distribute. -->
 
-The table shows what usually happens when you combine your code with a dependency.
+The table shows what usually happens when you combine your code with a dependency. It assumes that the dependency is combined with your code into one program, and that you distribute that program to other people. Other cases, such as running a dependency as a separate program or using it only inside your own group, can come out differently.
 
 | Dependency license | What happens to the combined program | Example |
 |---|---|---|
