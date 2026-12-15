@@ -194,7 +194,17 @@ Table: Compatibility grid. Rows are dependency licenses. Columns are project lic
 
 ::::::::::::::::::::::::::::::: solution
 
-<!-- TODO (group, expert): answer key for the grid. -->
+<!-- TODO (group, expert): answer key for the grid. Proposal for the expert to correct, not yet checked. It follows the table in "Why can licenses clash?": the dependency is combined with your code into one program, and you distribute that program.
+
+Assumed versions: GPL 2.0 or later. Assumed meaning of "Commercial": proprietary terms, where you do not share your source.
+
+Row BSD (permissive dependency): no X in any column. Keep the required notices.
+
+Row GPL (strong copyleft dependency): X under BSD, MIT, Apache, LGPL, and Commercial, because the combined program must be released under the GPL. No X under GPL. Open point for the expert: Apache 2.0 with GPL 2.0 only, and with GPL 3.0, differ. State the version in the question if the grid keeps an Apache column.
+
+Row Commercial (proprietary dependency): cannot be marked from the license name alone. Every cell is "it depends" on the vendor's terms. The grid needs a way to say so, as the TODO above asks.
+
+Also decide whether the Commercial column should be dropped, since it is the least clear one. -->
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
