@@ -113,7 +113,7 @@ Berkeley researchers also built the INGRES database in the 1970s and released it
 
 ## Copyleft licenses
 
-At the other end of the spectrum are copyleft licenses. The idea: "we give you this freedom, and you make sure the next person has it too." They are sometimes called viral licenses, because they require that derivative works (new works built on the original code) and modifications be licensed under the same terms as the copyleft license. This protects the openness of a project across its lifecycle.
+At the other end of the spectrum are copyleft licenses. The idea: "we give you this freedom, and you make sure the next person has it too." UC calls them hereditary licenses. You may also hear them called "viral", a loaded term, because they require that derivative works (new works built on the original code) and modifications be licensed under the same terms as the copyleft license. This protects the openness of a project across its lifecycle.
 
 Copyleft licenses may define what counts as a derivative work and what triggers the copyleft provision. So there are weak and strong copyleft licenses.
 

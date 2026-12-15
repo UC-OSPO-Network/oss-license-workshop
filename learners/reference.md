@@ -8,7 +8,7 @@ Permissive license
 : A license, such as BSD or MIT, that allows you to use, modify, and redistribute the code with little restriction. It leaves no proprietary control to the original owner.
 
 Copyleft license
-: A license that requires any modified or unmodified code you redistribute to be licensed under the same form of license. The University of California (UC) calls these licenses "hereditary". They are sometimes called "viral".
+: A license that requires any modified or unmodified code you redistribute to be licensed under the same form of license. The University of California (UC) calls these licenses "hereditary". You may also hear them called "viral", a loaded term that some people avoid.
 
 Hereditary
 : UC's term for a copyleft license. Refer to copyleft license.
@@ -29,7 +29,7 @@ Copyright
 : Applies to original works of authorship. It protects the expression of an idea, but not the idea itself. It applies automatically and does not require a © notice. The copyright owner has the exclusive right to copy, distribute, modify, perform, and display the work.
 
 Patent
-: Applies to inventions. An invention must meet five criteria: patentable subject matter, utility, novelty, non-obviousness, and enablement. A patent is not automatic: the inventor must apply for one. A patent gives the right to use, make, sell, offer for sale, and import.
+: Applies to inventions. An invention must meet five criteria: patentable subject matter, utility, novelty, non-obviousness, and enablement. A patent is not automatic: the inventor must apply for one. A patent gives its owner the right to exclude others from making, using, selling, offering for sale, or importing the invention.
 
 License
 : Permission from the copyright or patent owner to use, copy, distribute, make, or sell the work or invention. The owner can set restrictions or obligations on use in the license.

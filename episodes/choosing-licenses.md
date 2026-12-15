@@ -57,7 +57,7 @@ At the University of California:
 - Code created in connection with your research project or your staff position is typically owned by The Regents of the University of California.
 - Grants may stipulate that the funder owns the results of the research, including code, or require a specific license.
 
-You can learn more in the University of California's [copyright policy resources](https://copyright.universityofcalifornia.edu/). It is important to understand how the policy applies to your case. The resources explain details beyond the scope of this lesson.
+You can learn more in the University of California's [copyright policy resources](https://copyright.universityofcalifornia.edu/). It is important to understand how the policy applies to your case. The resources explain the details for different kinds of work and funding, which this lesson does not cover.
 
 ## Work with your technology transfer office (TTO)
 
