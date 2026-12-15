@@ -109,6 +109,30 @@ Two UC projects show different paths:
 
 Most research tools never follow either path, and that is fine.
 
+:::::::::::::::::::::::::::::::::::::::: challenge
+
+## Challenge: does COSS fit?
+
+<!-- Draft scenario for Karla and the expert to check. The answer uses only the questions above. -->
+
+A research lab has released a data-cleaning tool under a permissive license. Other labs use it. A staff member says, "We could start a company and sell it." Use the four questions above to decide what the lab should do first. Which answers would make COSS a poor fit?
+
+::::::::::::::::::::::::::::::: solution
+
+The first step is to ask about goals and to talk to the TTO early. Ownership and funding terms can limit the lab's options, and the staff member may not be the person who decides.
+
+COSS is a poor fit if:
+
+- The lab's goal is research use, not a company. A standard open license is enough.
+- No one can name something customers would pay for that the lab does not give away, such as enterprise features, a hosted service, or support.
+- No market could support a business around the tool.
+
+COSS can fit if the lab does have a goal for a business, something it could sell, and a market, and the TTO agrees. The license still stays open. The business sells something else.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
 Some licenses limit commercial use. As Episode 2 explains, they are source available licenses, not open source licenses.
 
 ## UC resources

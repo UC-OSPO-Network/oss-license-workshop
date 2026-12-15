@@ -196,6 +196,18 @@ MIT, GPL 2.0, LGPL, BSD 3-Clause, MPL, GPL 3.0
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+Now explain your sorting. In one or two sentences, say what feature separates the weak copyleft pair from the strong copyleft pair. Then say what a weak copyleft license still allows you to do with your own code.
+
+::::::::::::::::::::::::::::::: solution
+
+<!-- Draft answer built from the weak copyleft paragraph earlier in this episode. An expert should confirm. -->
+
+A weak copyleft license limits the scope of what counts as a derivative work, or the trigger for the copyleft terms. A strong copyleft license does not give you that room: if you combine your code with GPL code and distribute the result, your code must be placed under the GPL.
+
+With a weak copyleft license such as the LGPL, you may be able to link to the library dynamically and keep your own code under the license of your choice. The library itself keeps its license.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::::::: challenge

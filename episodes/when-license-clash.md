@@ -75,7 +75,22 @@ Table: What happens when you combine your code with a dependency
 
 Copyleft terms usually apply when you distribute the combined program, for example by giving it to someone outside your organization. A license can define distribution broadly. The GNU Affero General Public License (AGPL) also covers running the code on a network server, so some organizations restrict its use.
 
-<!-- TODO (group, expert): worked clash example. Suggested story: Valentina's project is under a permissive license and she wants to keep one part closed. One dependency is under the GPL. What does the GPL ask of her? State the version, the linking, and the distribution. Also decide what counts as distribution inside a university. -->
+### Worked example: a clash
+
+<!-- Draft worked example for the expert to check. It follows the table above and adds nothing to it. -->
+
+Valentina wants to share her analysis tool with another lab. She keeps one part of it closed because it contains a method that her lab has not published. She would like the shared part under a permissive license.
+
+Her tool uses mysqlclient, which is under GPL 2.0 or later. Here is how she can work through the clash:
+
+1. **Name the dependency license.** GPL 2.0 or later is strong copyleft.
+2. **Check the situation.** She plans to combine mysqlclient with her code into one program and give that program to another lab. That is distribution outside her group, so the copyleft terms apply.
+3. **Read the table.** For a strong copyleft dependency, the combined program must be released under the same license. A permissive license for the combined program, and a closed part inside it, do not fit.
+4. **Look for a way out.** She can replace mysqlclient with a package under a permissive or weak copyleft license. She can share the closed part separately, under its own terms, so that it is not part of the combined program. Or she can release everything under the GPL. Each choice changes what she can promise the other lab, so she checks with her TTO before she picks one.
+
+The clash appeared because of one dependency she had never checked. This is why you record the license of every dependency before you share.
+
+<!-- TODO (expert): confirm the options in step 4 and decide what counts as distribution inside a university. -->
 
 ## Find the licenses of your dependencies
 
