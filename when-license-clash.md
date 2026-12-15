@@ -63,7 +63,7 @@ When you use someone else's code, their license applies to what you do with it. 
 
 <!-- Draft for the expert to check. Assumes the dependency is combined with your code into one program that you distribute. -->
 
-The table shows what usually happens when you combine your code with a dependency.
+The table shows what usually happens when you combine your code with a dependency. It assumes that the dependency is combined with your code into one program, and that you distribute that program to other people. Other cases, such as running a dependency as a separate program or using it only inside your own group, can come out differently.
 
 | Dependency license | What happens to the combined program | Example |
 |---|---|---|
@@ -75,7 +75,22 @@ Table: What happens when you combine your code with a dependency
 
 Copyleft terms usually apply when you distribute the combined program, for example by giving it to someone outside your organization. A license can define distribution broadly. The GNU Affero General Public License (AGPL) also covers running the code on a network server, so some organizations restrict its use.
 
-<!-- TODO (group, expert): worked clash example. Suggested story: Valentina's project is under a permissive license and she wants to keep one part closed. One dependency is under the GPL. What does the GPL ask of her? State the version, the linking, and the distribution. Also decide what counts as distribution inside a university. -->
+### Worked example: a clash
+
+<!-- Draft worked example for the expert to check. It follows the table above and adds nothing to it. -->
+
+Valentina wants to share her analysis tool with another lab. She keeps one part of it closed because it contains a method that her lab has not published. She would like the shared part under a permissive license.
+
+Her tool uses mysqlclient, which is under GPL 2.0 or later. Here is how she can work through the clash:
+
+1. **Name the dependency license.** GPL 2.0 or later is strong copyleft.
+2. **Check the situation.** She plans to combine mysqlclient with her code into one program and give that program to another lab. That is distribution outside her group, so the copyleft terms apply.
+3. **Read the table.** For a strong copyleft dependency, the combined program must be released under the same license. A permissive license for the combined program, and a closed part inside it, do not fit.
+4. **Look for a way out.** She can replace mysqlclient with a package under a permissive or weak copyleft license. She can share the closed part separately, under its own terms, so that it is not part of the combined program. Or she can release everything under the GPL. Each choice changes what she can promise the other lab, so she checks with her TTO before she picks one.
+
+The clash appeared because of one dependency she had never checked. This is why you record the license of every dependency before you share.
+
+<!-- TODO (expert): confirm the options in step 4 and decide what counts as distribution inside a university. -->
 
 ## Find the licenses of your dependencies
 
@@ -91,19 +106,27 @@ Dependencies are not only code. Data can have a license too, and the license sho
 
 ## Challenge: list Valentina's dependencies
 
-<!-- TODO (group): supply four or five real packages with their real licenses, including one weak copyleft and one strong copyleft package. -->
+<!-- Draft for the group. Licenses checked on PyPI and in each source repository on 2026-12-08. Licenses can change between versions. -->
 
 Valentina's project uses the packages in the table below. For each package, say which category its license belongs to: permissive, weak copyleft, or strong copyleft.
 
 | Package | License |
 |---|---|
-| TODO | TODO |
+| [NumPy](https://pypi.org/project/numpy/) | BSD 3-Clause (some bundled code has other permissive terms) |
+| [pandas](https://pypi.org/project/pandas/) | BSD 3-Clause |
+| [Requests](https://pypi.org/project/requests/) | Apache 2.0 |
+| [Paramiko](https://pypi.org/project/paramiko/) | LGPL 2.1 |
+| [mysqlclient](https://pypi.org/project/mysqlclient/) | GPL 2.0 or later |
 
 Table: Valentina's packages and their licenses
 
 ::::::::::::::::::::::::::::::: solution
 
-<!-- TODO (group): answer key for the table above. -->
+<!-- Draft answer key. An expert should confirm. -->
+
+- Permissive: NumPy, pandas, and Requests. Requests uses Apache 2.0, which also grants patent rights, so UC rates some ways of distributing it as moderate risk.
+- Weak copyleft: Paramiko.
+- Strong copyleft: mysqlclient. This is the package to look at first if Valentina wants to keep part of her project closed.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -171,7 +194,17 @@ Table: Compatibility grid. Rows are dependency licenses. Columns are project lic
 
 ::::::::::::::::::::::::::::::: solution
 
-<!-- TODO (group, expert): answer key for the grid. -->
+<!-- TODO (group, expert): answer key for the grid. Proposal for the expert to correct, not yet checked. It follows the table in "Why can licenses clash?": the dependency is combined with your code into one program, and you distribute that program.
+
+Assumed versions: GPL 2.0 or later. Assumed meaning of "Commercial": proprietary terms, where you do not share your source.
+
+Row BSD (permissive dependency): no X in any column. Keep the required notices.
+
+Row GPL (strong copyleft dependency): X under BSD, MIT, Apache, LGPL, and Commercial, because the combined program must be released under the GPL. No X under GPL. Open point for the expert: Apache 2.0 with GPL 2.0 only, and with GPL 3.0, differ. State the version in the question if the grid keeps an Apache column.
+
+Row Commercial (proprietary dependency): cannot be marked from the license name alone. Every cell is "it depends" on the vendor's terms. The grid needs a way to say so, as the TODO above asks.
+
+Also decide whether the Commercial column should be dropped, since it is the least clear one. -->
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 

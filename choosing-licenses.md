@@ -57,7 +57,7 @@ At the University of California:
 - Code created in connection with your research project or your staff position is typically owned by The Regents of the University of California.
 - Grants may stipulate that the funder owns the results of the research, including code, or require a specific license.
 
-You can learn more in the University of California's [copyright policy resources](https://copyright.universityofcalifornia.edu/). It is important to understand how the policy applies to your case. The resources explain details beyond the scope of this lesson.
+You can learn more in the University of California's [copyright policy resources](https://copyright.universityofcalifornia.edu/). It is important to understand how the policy applies to your case. The resources explain the details for different kinds of work and funding, which this lesson does not cover.
 
 ## Work with your technology transfer office (TTO)
 
@@ -108,6 +108,30 @@ Two UC projects show different paths:
 <!-- Draft. Facts from Tim's iASSIST 2026 handout; the licenses were checked on 2026-11-12. Verify the Spark donation and the Ceph funding statements against primary sources before release. -->
 
 Most research tools never follow either path, and that is fine.
+
+:::::::::::::::::::::::::::::::::::::::: challenge
+
+## Challenge: does COSS fit?
+
+<!-- Draft scenario for Karla and the expert to check. The answer uses only the questions above. -->
+
+A research lab has released a data-cleaning tool under a permissive license. Other labs use it. A staff member says, "We could start a company and sell it." Use the four questions above to decide what the lab should do first. Which answers would make COSS a poor fit?
+
+::::::::::::::::::::::::::::::: solution
+
+The first step is to ask about goals and to talk to the TTO early. Ownership and funding terms can limit the lab's options, and the staff member may not be the person who decides.
+
+COSS is a poor fit if:
+
+- The lab's goal is research use, not a company. A standard open license is enough.
+- No one can name something customers would pay for that the lab does not give away, such as enterprise features, a hosted service, or support.
+- No market could support a business around the tool.
+
+COSS can fit if the lab does have a goal for a business, something it could sell, and a market, and the TTO agrees. The license still stays open. The business sells something else.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 Some licenses limit commercial use. As Episode 2 explains, they are source available licenses, not open source licenses.
 

@@ -13,8 +13,6 @@ exercises: 15
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-<!-- wbcheck AI202: No exercise after instruction asks learners to explain the link between copyright and licensing. The only related items are in the opening myth/fact pre-assessment, which the instructor notes say i... -->
-
 - Explain what an open source software license is.
 - Explain how a license is related to copyright and intellectual property (IP) laws.
 - Articulate the implications of not applying a license to a software project.
@@ -175,7 +173,7 @@ They are not as prominent in the protection of the code itself.
 
 A patent applies to inventions.
 Unlike copyright, a patent is not automatic. The inventor must apply for one, and it is expensive.
-The rights a patent grants are to use, make, sell, offer for sale, and import.
+A patent gives its owner the right to exclude others from making, using, selling, offering for sale, or importing the invention.
 
 ::::::::::::::::::: spoiler
 
@@ -194,7 +192,7 @@ An invention must meet these criteria:
 ## What happens if you don't add a license?
 
 It's tempting to think: *"I put my code on GitHub, so anyone can use it."*
-Legally, that's not true. (Sound familiar? It's the first myth from the challenge.)
+This is a common misconception, and it is the first myth from the challenge. Seeing code on GitHub does not give you permission to use it.
 
 If a project has no license, default copyright applies: all rights are reserved by the author.
 Other people generally have no legal permission to use, modify, or redistribute your code, even though they can see it.
