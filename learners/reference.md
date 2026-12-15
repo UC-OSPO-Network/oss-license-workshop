@@ -8,7 +8,7 @@ Permissive license
 : A license, such as BSD or MIT, that allows you to use, modify, and redistribute the code with little restriction. It leaves no proprietary control to the original owner.
 
 Copyleft license
-: A license that requires any modified or unmodified code you redistribute to be licensed under the same form of license. The University of California (UC) calls these licenses "hereditary". They are sometimes called "viral".
+: A license that requires any modified or unmodified code you redistribute to be licensed under the same form of license. The University of California (UC) calls these licenses "hereditary". You may also hear them called "viral", a loaded term that some people avoid.
 
 Hereditary
 : UC's term for a copyleft license. Refer to copyleft license.
@@ -29,7 +29,7 @@ Copyright
 : Applies to original works of authorship. It protects the expression of an idea, but not the idea itself. It applies automatically and does not require a © notice. The copyright owner has the exclusive right to copy, distribute, modify, perform, and display the work.
 
 Patent
-: Applies to inventions. An invention must meet five criteria: patentable subject matter, utility, novelty, non-obviousness, and enablement. A patent is not automatic: the inventor must apply for one. A patent gives the right to use, make, sell, offer for sale, and import.
+: Applies to inventions. An invention must meet five criteria: patentable subject matter, utility, novelty, non-obviousness, and enablement. A patent is not automatic: the inventor must apply for one. A patent gives its owner the right to exclude others from making, using, selling, offering for sale, or importing the invention.
 
 License
 : Permission from the copyright or patent owner to use, copy, distribute, make, or sell the work or invention. The owner can set restrictions or obligations on use in the license.
@@ -103,6 +103,15 @@ All Rights Reserved
 Attribution
 : Giving credit to the authors of a work. Many licenses require you to keep their copyright notice and the license text when you redistribute the code.
 
+Non-exclusive
+: A permission the owner can give to more than one person. If you license your code on a non-exclusive basis, you can still use it yourself and license it to others, on the same terms or different ones.
+
+Lock file
+: A file that records the exact version of every package a project uses, including the packages those packages need. Examples are `poetry.lock`, `renv.lock`, and `package-lock.json`.
+
+`CITATION.cff`
+: A plain-text file in a repository that tells people how to cite the software. It uses the Citation File Format and can also state the license.
+
 Repository
 : A place where a project's files and their history of changes are stored, such as a project on GitHub.
 
@@ -123,4 +132,4 @@ The definitions of copyright, patent, license, open source license, royalty-free
 
 The definitions of OSI-approved, derivative work, All Rights Reserved, intellectual property, trademark, work for hire, and proprietary license are adapted from [Software Licensing](https://intersect-training.org/software-licensing/) by David E. Bernholdt, Lauren E. Milechin, Dave Rumph, Michael A. Heroux, and James Willenbring (INTERSECT), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: shortened and lightly reworded.
 
-The definitions of dependency, license compatibility, package manager, toolchain, dynamic linking, copyleft trigger, enjoined, attribution, repository, and OSPO are drafts by the lesson authors and still need review ([issue #26](https://github.com/UC-OSPO-Network/oss-license-workshop/issues/26)).
+The definitions of dependency, license compatibility, package manager, toolchain, dynamic linking, copyleft trigger, enjoined, attribution, non-exclusive, lock file, `CITATION.cff`, repository, and OSPO are drafts by the lesson authors and still need review ([issue #26](https://github.com/UC-OSPO-Network/oss-license-workshop/issues/26)).
