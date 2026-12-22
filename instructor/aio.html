@@ -365,7 +365,7 @@
         
 <section id="aio-why-license"><p>Content from <a href="why-license.html">Why License?</a></p>
 <hr>
-<p>Last updated on 2026-11-12 |
+<p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/UC-OSPO-Network/oss-license-workshop/edit/main/episodes/why-license.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 30 minutes</p>
@@ -390,7 +390,6 @@
 <div class="card-body">
 <div class="inner bordered">
 <h3 class="card-title">Objectives</h3>
-<!-- wbcheck AI202: No exercise after instruction asks learners to explain the link between copyright and licensing. The only related items are in the opening myth/fact pre-assessment, which the instructor notes say i... -->
 <ul>
 <li>Explain what an open source software license is.</li>
 <li>Explain how a license is related to copyright and intellectual
@@ -1440,7 +1439,7 @@ any links that you are not going to use.
  -->
 </section></section><section id="aio-when-license-clash"><p>Content from <a href="when-license-clash.html">When Licenses Clash</a></p>
 <hr>
-<p>Last updated on 2026-11-12 |
+<p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/UC-OSPO-Network/oss-license-workshop/edit/main/episodes/when-license-clash.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 30 minutes</p>
@@ -1626,20 +1625,42 @@ and what its source allows.</p>
 <div id="challenge-list-valentinas-dependencies" class="callout-inner">
 <h3 class="callout-title">Challenge: list Valentina’s dependencies</h3>
 <div class="callout-content">
-<!-- TODO (group): supply four or five real packages with their real licenses, including one weak copyleft and one strong copyleft package. -->
+<!-- Draft for the group. Licenses checked on PyPI and in each source repository on 2026-12-08. Licenses can change between versions. -->
 <p>Valentina’s project uses the packages in the table below. For each
 package, say which category its license belongs to: permissive, weak
 copyleft, or strong copyleft.</p>
 <table class="table">
 <caption>Valentina’s packages and their licenses</caption>
+<colgroup>
+<col width="50%">
+<col width="50%">
+</colgroup>
 <thead><tr>
 <th>Package</th>
 <th>License</th>
 </tr></thead>
-<tbody><tr>
-<td>TODO</td>
-<td>TODO</td>
-</tr></tbody>
+<tbody>
+<tr>
+<td><a href="https://pypi.org/project/numpy/" class="external-link">NumPy</a></td>
+<td>BSD 3-Clause (some bundled code has other permissive terms)</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/pandas/" class="external-link">pandas</a></td>
+<td>BSD 3-Clause</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/requests/" class="external-link">Requests</a></td>
+<td>Apache 2.0</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/paramiko/" class="external-link">Paramiko</a></td>
+<td>LGPL 2.1</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/mysqlclient/" class="external-link">mysqlclient</a></td>
+<td>GPL 2.0 or later</td>
+</tr>
+</tbody>
 </table>
 </div>
 </div>
@@ -1651,7 +1672,15 @@ copyleft, or strong copyleft.</p>
 </button>
 <div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
-<!-- TODO (group): answer key for the table above. -->
+<!-- Draft answer key. An expert should confirm. -->
+<ul>
+<li>Permissive: NumPy, pandas, and Requests. Requests uses Apache 2.0,
+which also grants patent rights, so UC rates some ways of distributing
+it as moderate risk.</li>
+<li>Weak copyleft: Paramiko.</li>
+<li>Strong copyleft: mysqlclient. This is the package to look at first
+if Valentina wants to keep part of her project closed.</li>
+</ul>
 </div>
 </div>
 </div>
@@ -1877,7 +1906,7 @@ repository.</li>
 <button class="accordion-button instructor-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInstructor1" aria-expanded="false" aria-controls="collapseInstructor1">
   <h3 class="accordion-header" id="headingInstructor1">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="edit-2"></i></div> Narrative outline: Santiago (draft for the group to edit) </h3>
 </button>
-<div id="collapseInstructor1" class="accordion-collapse collapse" aria-labelledby="headingInstructor1" data-bs-parent="#accordionInstructor1">
+<div id="collapseInstructor1" class="accordion-collapse collapse" data-bs-parent="#accordionInstructor1" aria-labelledby="headingInstructor1">
 <div class="accordion-body">
 <ul>
 <li>Santiago wrote a tool for a campus group as part of his job. A
@@ -1896,7 +1925,7 @@ repository and README.</li>
 <button class="accordion-button instructor-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInstructor2" aria-expanded="false" aria-controls="collapseInstructor2">
   <h3 class="accordion-header" id="headingInstructor2">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="edit-2"></i></div> Notes for the exercises </h3>
 </button>
-<div id="collapseInstructor2" class="accordion-collapse collapse" aria-labelledby="headingInstructor2" data-bs-parent="#accordionInstructor2">
+<div id="collapseInstructor2" class="accordion-collapse collapse" data-bs-parent="#accordionInstructor2" aria-labelledby="headingInstructor2">
 <div class="accordion-body">
 <p>The exercises take about 15 minutes in total.</p>
 <ul>
@@ -2062,7 +2091,7 @@ from your pair to the group.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
 <div class="accordion-body">
 <ol style="list-style-type: decimal">
 <li>At UC, code written for a staff position is typically owned by The
@@ -2135,7 +2164,7 @@ a related product or service it does not give away</li>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
 <div class="accordion-body">
 <!-- Draft answers for the group to check. An expert should confirm the policy statements. -->
 <ol style="list-style-type: decimal">
@@ -2285,7 +2314,7 @@ any links that you are not going to use.
         <p>Materials licensed under <a href="LICENSE.html">CC-BY 4.0</a> by the authors</p>
 
         <p>Template licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="external-link">CC-BY 4.0</a> by <a href="https://carpentries.org/" class="external-link">The Carpentries</a></p>
-        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.2)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
+        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.3)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
 		</div>
 		</footer>
 </div> <!-- / div.container -->
@@ -2308,8 +2337,8 @@ any links that you are not going to use.
   "url": "https://UC-OSPO-Network.github.io/oss-license-workshop/instructor/aio.html",
   "identifier": "https://UC-OSPO-Network.github.io/oss-license-workshop/instructor/aio.html",
   "dateCreated": "2026-08-28",
-  "dateModified": "2026-12-08",
-  "datePublished": "2026-12-08"
+  "dateModified": "2026-12-22",
+  "datePublished": "2026-12-22"
 }
 
   </script><script>
